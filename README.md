@@ -9,7 +9,7 @@ protocols, honest baselines, and uncertainty that says how far to trust a predic
 
 ### Featured work
 
-**[Molecular property prediction under a strict protocol](https://github.com/ItisAarya/molecular-property-prediction-public)** · [live demo](https://molecule-property-predictor.streamlit.app) · [DOI](https://doi.org/10.5281/zenodo.22734878)<br>
+**[Molecular property prediction under a strict protocol](https://github.com/ItisAarya/molecular-property-prediction-public)** · [live demo](https://molecular-property-predictor.streamlit.app) · [DOI](https://doi.org/10.5281/zenodo.22734878)<br>
 Graph neural network + transformer fusion on eight MoleculeNet datasets and six scaffold
 splits. Found that in ClinTox and BBBP the way a SMILES string is written predicts the label;
 with that leak removed, fusion no longer beats a descriptor baseline or a plain graph network.<br>
